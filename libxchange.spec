@@ -1,7 +1,7 @@
-%global upstream_version        1.3.0
+%global upstream_version        1.3.1-rc1
 
 Name:            libxchange
-Version:         1.3.0
+Version:         1.3.1~rc1
 Release:         %autorelease
 Summary:         Structured data representation and JSON support for C/C++
 License:         Unlicense
